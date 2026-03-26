@@ -1,5 +1,6 @@
 import Container from "@/app/components/layout/Container";
 import CyberButton from "@/app/components/layout/CyberButton";
+import LetterGlitch from "./ui/LetterGlitch";
 
 export default function Hero() {
   return (
@@ -12,7 +13,7 @@ export default function Hero() {
                 STATUS: SYSTEM.ONLINE
               </div>
 
-              <h1 className="text-5xl md:text-7xl leading-[0.95] uppercase">
+              <h1 className="text-4xl md:text-7xl leading-[0.95] uppercase">
                 Architecting
                 <br />
                 <span className="text-[#00ff3b]">Raw Digital</span>
@@ -31,13 +32,17 @@ export default function Hero() {
             </div>
 
             <div className="flex flex-wrap gap-4 mt-8">
-              <CyberButton>FETCH_PROJECTS()</CyberButton>
-              <CyberButton variant="outline">READ_MANIFESTO</CyberButton>
+              <CyberButton className="w-full sm:w-auto">
+                FETCH_PROJECTS()
+              </CyberButton>
+              <CyberButton variant="outline" className="w-full sm:w-auto">
+                READ_MANIFESTO
+              </CyberButton>
             </div>
           </div>
 
-          <div className="p-6 md:p-10 flex items-start justify-center">
-            <div className="w-full h-full flex items-center justify-center">
+          <div className="hidden w-full h-auto md:flex items-start justify-center">
+            {/* <div className="w-full h-full flex items-center justify-center">
               <div className="border border-[#c000ff] p-6">
                 <div className="border border-[#c000ff] p-6">
                   <div className="border border-[#c000ff] p-8 text-center">
@@ -48,7 +53,13 @@ export default function Hero() {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
+            <LetterGlitch
+              glitchSpeed={50}
+              centerVignette={false}
+              outerVignette={false}
+              smooth={true}
+            />
           </div>
         </div>
       </Container>

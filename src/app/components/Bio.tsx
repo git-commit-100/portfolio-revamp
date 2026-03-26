@@ -10,7 +10,7 @@ export default function Bio() {
               01_BIO
             </div>
 
-            <p className="text-sm md:text-base leading-7 max-w-[240px] font-mono-terminal">
+            <p className="text-sm md:text-base leading-7 w-full font-mono-terminal">
               I am a code-first creator. I do not design interfaces; I engineer
               interactions using raw primitives and high-contrast logic.
             </p>

@@ -1,4 +1,5 @@
 import Container from "@/app/components/layout/Container";
+import SectionTitle from "./layout/SectionTitle";
 
 const skillGroups = [
   {
@@ -7,7 +8,14 @@ const skillGroups = [
   },
   {
     title: "STACK.SOFTWARE",
-    items: ["RUST", "REACT.BIN", "TAILWIND.ASM"],
+    items: [
+      "RUST",
+      "REACT.BIN",
+      "TAILWIND.ASM",
+      "NEXT.JS",
+      "TAILWIND CSS",
+      "TYPESCRIPT",
+    ],
   },
   {
     title: "STACK.UTILITIES",
@@ -19,23 +27,29 @@ export default function Skills() {
   return (
     <section id="skills" className="py-10 md:py-16">
       <Container>
+        <div className="text-center mb-8 md:mb-10">
+          <h2 className="font-mono-terminal text-2xl md:text-4xl font-bold uppercase">
+            03_STACK
+          </h2>
+        </div>
         <div className="grid md:grid-cols-3 border border-white relative">
           {skillGroups.map((group, index) => (
             <div
               key={group.title}
               className={`p-6 md:p-8 ${
-                index !== skillGroups.length - 1 ? "border-b md:border-b-0 md:border-r border-white" : ""
+                index !== skillGroups.length - 1
+                  ? "border-b md:border-b-0 md:border-r border-white"
+                  : ""
               }`}
             >
-              <div className="inline-block border border-white px-2 py-1 font-mono-terminal text-xs font-bold mb-5">
-                {group.title}
-              </div>
+              <SectionTitle title={group.title} />
 
               <div className="flex flex-wrap gap-3">
                 {group.items.map((item) => (
                   <span
                     key={item}
-                    className="border border-white px-3 py-2 font-mono-terminal text-xs md:text-sm font-bold uppercase"
+                    className="border border-white px-3 py-2 font-mono-terminal text-xs md:text-sm font-bold 
+                    uppercase hover:scale-110 transition-all duration-300 hover:bg-white hover:text-black"
                   >
                     {item}
                   </span>
@@ -43,8 +57,6 @@ export default function Skills() {
               </div>
             </div>
           ))}
-
-          <div className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-32 bg-white/15 rounded-full pointer-events-none" />
         </div>
       </Container>
     </section>

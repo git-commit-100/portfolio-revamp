@@ -4,11 +4,13 @@ import clsx from "clsx";
 type CyberButtonProps = {
   children: ReactNode;
   variant?: "filled" | "outline";
+  className?: string;
 };
 
 export default function CyberButton({
   children,
   variant = "filled",
+  className = "",
 }: CyberButtonProps) {
   return (
     <button
@@ -17,7 +19,8 @@ export default function CyberButton({
         variant === "filled" &&
           "bg-[#00ff3b] text-black border-[#00ff3b] hover:opacity-90",
         variant === "outline" &&
-          "bg-transparent text-white border-white hover:bg-white hover:text-black"
+          "bg-transparent text-white border-white hover:bg-white hover:text-black",
+        className
       )}
     >
       {children}

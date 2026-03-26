@@ -49,7 +49,7 @@ export default function Experience() {
                   </p>
                 </div>
 
-                <div className="self-start border border-white px-4 py-2 font-mono-terminal text-xs md:text-sm font-bold uppercase whitespace-nowrap">
+                <div className="self-end border border-white px-4 py-2 font-mono-terminal text-xs md:text-sm md:self-start font-bold uppercase whitespace-nowrap">
                   {item.years}
                 </div>
               </div>
